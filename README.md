@@ -1,62 +1,94 @@
 <!--
-  Profile README for github.com/Harshitamugdha
-  The animated preview is a recording of the live site in /site (deployed by .github/workflows/pages.yml).
+  GitHub profile README for Harshita Mugdha.
+  Portfolio preview: ./assets/portfolio-preview.gif
 -->
 
 <a href="https://harshitamugdha.github.io/Harshitamugdha/">
-  <img alt="Harshita Mugdha portfolio: a dithered ceramic cat that reveals colour under the cursor, a name filled with moving marble, and split-flap boards counting live GitHub repos and commits" src="./assets/portfolio-preview.gif" width="100%">
+  <img alt="Harshita Mugdha's interactive developer portfolio" src="./assets/portfolio-preview.gif" width="100%">
 </a>
 
 <p align="right">
-  <a href="https://harshitamugdha.github.io/Harshitamugdha/"><img alt="Open the live site" src="https://img.shields.io/badge/live%20site-open-b5e853?style=flat-square&labelColor=141512"></a>
+  <a href="https://harshitamugdha.github.io/Harshitamugdha/"><img alt="Live portfolio" src="https://img.shields.io/badge/portfolio-live-b5e853?style=flat-square&labelColor=141512"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Harshitamugdha&label=profile%20views&color=b5e853&style=flat-square&labelColor=141512">
 </p>
 
-I design interfaces and then build them, from user research to React to the API underneath. The preview above is my portfolio: React, GSAP and WebGL, with numbers pulled live from this account.
+# Hi, I'm Harshita.
 
-### Selected work
+I'm a **full-stack developer** interested in building thoughtful web products, from interfaces and user experiences to APIs, databases, and deployment workflows.
 
-**StyleSync** · UX case study<br>
-A wardrobe app that styles the clothes you already own. Research, personas and ideation are done; prototyping is next.
+I work primarily with **JavaScript, TypeScript, React, Next.js, and Node.js**. I also enjoy exploring cloud infrastructure and the engineering behind shipping software.
 
-**[Udgam](https://github.com/Harshitamugdha/Udgam-SIH-PS143)** · Smart India Hackathon 2026<br>
-Satellite forensics that traces an oil spill back to the ship that caused it. I built the frontend.
+---
 
-**[ABHA Portal](https://github.com/Harshitamugdha/abha-portal)** · Course project, team of three<br>
-A health-record platform built around India’s ABHA ID. Full stack, in TypeScript.
+### Featured projects
 
-### Stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Harshitamugdha/Udgam-SIH-PS143">UDGAM</a></strong><br>
+      <sub>Smart India Hackathon 2026 · NTRO problem statement</sub>
+      <p>A satellite-forensics system for tracing oil spills to their likely source. I worked on the frontend for a map-based workflow covering detection, drift reconstruction, source attribution, and verification.</p>
+      <sub>Next.js · MapLibre · deck.gl · Geospatial data</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Harshitamugdha/mini-vercel">Mini Vercel</a></strong><br>
+      <sub>Full-stack deployment platform</sub>
+      <p>A Vercel-inspired platform that makes the deployment pipeline visible, connecting a React app to GitHub Actions and Amazon S3. Includes a dashboard-oriented workflow for projects and deployments.</p>
+      <sub>React · TypeScript · Node.js · Express · MongoDB · AWS S3</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Harshitamugdha/abha-portal">ABHA Health-Record Portal</a></strong><br>
+      <sub>Full-stack course project · Team project</sub>
+      <p>A role-based health-record portal built around India's ABHA identity, with patient-controlled consent, scoped access, and audit logging. Uses a mock ABHA sign-in flow; it is not connected to the live ABDM system.</p>
+      <sub>Next.js · React · TypeScript · PostgreSQL · Prisma · Zod</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Medora</strong><br>
+      <sub>Team project · Symptom analysis</sub>
+      <p>A symptom-analysis web app built with a Node.js backend and MongoDB, integrating Gemini and Grok APIs through predefined prompts. Includes Google OAuth and JWT-based authentication.</p>
+      <sub>HTML · CSS · Three.js · Node.js · MongoDB</sub>
+    </td>
+  </tr>
+</table>
 
+---
+
+### Tech stack
+
+**Frontend**  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,react,js,ts,nodejs,express,mysql,mongodb,cpp,aws,githubactions,git&theme=dark&perline=12">
-  <img alt="Figma, React, JavaScript, TypeScript, Node.js, Express, MySQL, MongoDB, C++, AWS, GitHub Actions, Git" src="https://skillicons.dev/icons?i=figma,react,js,ts,nodejs,express,mysql,mongodb,cpp,aws,githubactions,git&theme=light&perline=12">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark">
+  <img alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=light">
 </picture>
 
-### Activity
+**Backend, databases & cloud**  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,aws,docker&theme=dark">
+  <img alt="Node.js, Express, MongoDB, PostgreSQL, MySQL, AWS, Docker" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,aws,docker&theme=light">
+</picture>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Harshitamugdha&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0c0d0b&title_color=ecede6&text_color=a3a59b&icon_color=b5e853&ring_color=b5e853&border_color=2a2c26&border_radius=14">
-    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Harshitamugdha&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=ffffff&title_color=1f2328&text_color=57606a&icon_color=4d7c0f&ring_color=4d7c0f&border_color=d0d7de&border_radius=14" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Harshitamugdha&background=0c0d0b&border=2a2c26&stroke=2a2c26&ring=b5e853&fire=b5e853&currStreakNum=ecede6&sideNums=ecede6&currStreakLabel=b5e853&sideLabels=a3a59b&dates=a3a59b&border_radius=14">
-    <img alt="Commit streak" src="https://streak-stats.demolab.com?user=Harshitamugdha&background=ffffff&border=d0d7de&stroke=d0d7de&ring=4d7c0f&fire=4d7c0f&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=4d7c0f&sideLabels=57606a&dates=57606a&border_radius=14" width="49%">
-  </picture>
-</p>
+**Tools & other technologies**  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,cpp,figma&theme=dark">
+  <img alt="Git, GitHub, GitHub Actions, C++, Figma" src="https://skillicons.dev/icons?i=git,github,githubactions,cpp,figma&theme=light">
+</picture>
+
+---
+
+### GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=0c0d0b&color=a3a59b&title_color=ecede6&line=b5e853&point=ecede6&area=true&area_color=b5e853&hide_border=false&radius=14&custom_title=Contributions%20in%20the%20last%2031%20days">
-  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=ffffff&color=57606a&title_color=1f2328&line=4d7c0f&point=1f2328&area=true&area_color=4d7c0f&hide_border=false&radius=14&custom_title=Contributions%20in%20the%20last%2031%20days" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=0c0d0b&color=a3a59b&title_color=ecede6&line=b5e853&point=ecede6&area=true&area_color=b5e853&hide_border=false&radius=14&custom_title=Contribution%20activity">
+  <img alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=ffffff&color=57606a&title_color=1f2328&line=4d7c0f&point=1f2328&area=true&area_color=4d7c0f&hide_border=false&radius=14&custom_title=Contribution%20activity" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitamugdha/Harshitamugdha/output/github-snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Harshitamugdha/Harshitamugdha/output/github-snake.svg" width="100%">
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/Harshitamugdha/Harshitamugdha/output/github-snake.svg" width="100%">
 </picture>
 
-<!--
-### Contact
-Uncomment after filling in real links.
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> · <a href="mailto:YOUR_EMAIL">Email</a>
--->
+<p align="center">
+  <sub>Building, learning, and shipping one project at a time.</sub>
+</p>
