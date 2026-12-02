@@ -24,14 +24,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Harshitamugdha/Udgam-SIH-PS143"><img src="./assets/project-udgam.svg" alt="UDGAM project illustration" width="100%"></a>
       <h3>🌊 <a href="https://github.com/Harshitamugdha/Udgam-SIH-PS143">UDGAM</a></h3>
       <sub><b>SMART INDIA HACKATHON 2026 · NTRO</b></sub>
       <p>Satellite forensics for tracing oil spills to their likely source. I own the frontend for a geospatial workflow spanning slick detection, drift reconstruction, source attribution, and verification.</p>
       <sub><b>Built with</b> Next.js · MapLibre · deck.gl</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Harshitamugdha/mini-vercel"><img src="./assets/project-minivercel.svg" alt="Mini Vercel project illustration" width="100%"></a>
       <h3>🚀 <a href="https://github.com/Harshitamugdha/mini-vercel">Mini Vercel</a></h3>
       <sub><b>FULL-STACK / CLOUD</b></sub>
       <p>A Vercel-inspired deployment platform that makes CI/CD visible. Connects a React app with GitHub Actions and Amazon S3, with a dashboard for projects and deployment activity.</p>
@@ -40,14 +38,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Harshitamugdha/abha-portal"><img src="./assets/project-abha.svg" alt="ABHA health-record portal illustration" width="100%"></a>
       <h3>🩺 <a href="https://github.com/Harshitamugdha/abha-portal">ABHA Health-Record Portal</a></h3>
       <sub><b>FULL-STACK COURSE PROJECT</b></sub>
       <p>A role-based health-record portal built around India's ABHA identity, with patient-controlled consent, scoped access, and audit logging. Sign-in is simulated; this is not connected to the live ABDM system.</p>
       <sub><b>Built with</b> Next.js · TypeScript · PostgreSQL · Prisma · Zod</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/project-medora.svg" alt="Medora project illustration" width="100%">
       <h3>✦ Medora</h3>
       <sub><b>TEAM PROJECT · SYMPTOM ANALYSIS</b></sub>
       <p>A symptom-analysis web app with a Node.js backend and MongoDB, integrating Gemini and Grok APIs through predefined prompts. Includes Google OAuth and JWT-based authentication.</p>
