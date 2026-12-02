@@ -1,94 +1,109 @@
-<!--
-  GitHub profile README for Harshita Mugdha.
-  Portfolio preview: ./assets/portfolio-preview.gif
--->
+<!-- GitHub profile README for Harshita Mugdha -->
 
-<a href="https://harshitamugdha.github.io/Harshitamugdha/">
-  <img alt="Harshita Mugdha's interactive developer portfolio" src="./assets/portfolio-preview.gif" width="100%">
-</a>
-
-<p align="right">
-  <a href="https://harshitamugdha.github.io/Harshitamugdha/"><img alt="Live portfolio" src="https://img.shields.io/badge/portfolio-live-b5e853?style=flat-square&labelColor=141512"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Harshitamugdha&label=profile%20views&color=b5e853&style=flat-square&labelColor=141512">
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="Harshita Mugdha — Full-stack developer" width="100%">
 </p>
 
-# Hi, I'm Harshita.
+<p align="center">
+  <a href="https://harshitamugdha.github.io/Harshitamugdha/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-FF6B8A?style=for-the-badge&labelColor=21143D" alt="Visit portfolio">
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Harshitamugdha&label=PROFILE%20VIEWS&color=A78BFA&style=for-the-badge&labelColor=171a14" alt="Profile views">
+</p>
 
-I'm a **full-stack developer** interested in building thoughtful web products, from interfaces and user experiences to APIs, databases, and deployment workflows.
+<p align="center">
+  Full-stack developer building thoughtful web experiences, from interfaces and APIs to databases and deployment.
+  <br>
+  <sub>JavaScript · TypeScript · React · Next.js · Node.js</sub>
+</p>
 
-I work primarily with **JavaScript, TypeScript, React, Next.js, and Node.js**. I also enjoy exploring cloud infrastructure and the engineering behind shipping software.
+<p align="center"><img src="./assets/profile-divider.svg" width="100%" alt="Animated gradient divider"></p>
 
----
-
-### Featured projects
+<h2 align="center">✳ Selected work</h2>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Harshitamugdha/Udgam-SIH-PS143">UDGAM</a></strong><br>
-      <sub>Smart India Hackathon 2026 · NTRO problem statement</sub>
-      <p>A satellite-forensics system for tracing oil spills to their likely source. I worked on the frontend for a map-based workflow covering detection, drift reconstruction, source attribution, and verification.</p>
-      <sub>Next.js · MapLibre · deck.gl · Geospatial data</sub>
+      <a href="https://github.com/Harshitamugdha/Udgam-SIH-PS143"><img src="./assets/project-udgam.svg" alt="UDGAM project illustration" width="100%"></a>
+      <h3>🌊 <a href="https://github.com/Harshitamugdha/Udgam-SIH-PS143">UDGAM</a></h3>
+      <sub><b>SMART INDIA HACKATHON 2026 · NTRO</b></sub>
+      <p>Satellite forensics for tracing oil spills to their likely source. I own the frontend for a geospatial workflow spanning slick detection, drift reconstruction, source attribution, and verification.</p>
+      <sub><b>Built with</b> Next.js · MapLibre · deck.gl</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Harshitamugdha/mini-vercel">Mini Vercel</a></strong><br>
-      <sub>Full-stack deployment platform</sub>
-      <p>A Vercel-inspired platform that makes the deployment pipeline visible, connecting a React app to GitHub Actions and Amazon S3. Includes a dashboard-oriented workflow for projects and deployments.</p>
-      <sub>React · TypeScript · Node.js · Express · MongoDB · AWS S3</sub>
+      <a href="https://github.com/Harshitamugdha/mini-vercel"><img src="./assets/project-minivercel.svg" alt="Mini Vercel project illustration" width="100%"></a>
+      <h3>🚀 <a href="https://github.com/Harshitamugdha/mini-vercel">Mini Vercel</a></h3>
+      <sub><b>FULL-STACK / CLOUD</b></sub>
+      <p>A Vercel-inspired deployment platform that makes CI/CD visible. Connects a React app with GitHub Actions and Amazon S3, with a dashboard for projects and deployment activity.</p>
+      <sub><b>Built with</b> React · TypeScript · Node.js · Express · MongoDB · AWS S3</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Harshitamugdha/abha-portal">ABHA Health-Record Portal</a></strong><br>
-      <sub>Full-stack course project · Team project</sub>
-      <p>A role-based health-record portal built around India's ABHA identity, with patient-controlled consent, scoped access, and audit logging. Uses a mock ABHA sign-in flow; it is not connected to the live ABDM system.</p>
-      <sub>Next.js · React · TypeScript · PostgreSQL · Prisma · Zod</sub>
+      <a href="https://github.com/Harshitamugdha/abha-portal"><img src="./assets/project-abha.svg" alt="ABHA health-record portal illustration" width="100%"></a>
+      <h3>🩺 <a href="https://github.com/Harshitamugdha/abha-portal">ABHA Health-Record Portal</a></h3>
+      <sub><b>FULL-STACK COURSE PROJECT</b></sub>
+      <p>A role-based health-record portal built around India's ABHA identity, with patient-controlled consent, scoped access, and audit logging. Sign-in is simulated; this is not connected to the live ABDM system.</p>
+      <sub><b>Built with</b> Next.js · TypeScript · PostgreSQL · Prisma · Zod</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Medora</strong><br>
-      <sub>Team project · Symptom analysis</sub>
-      <p>A symptom-analysis web app built with a Node.js backend and MongoDB, integrating Gemini and Grok APIs through predefined prompts. Includes Google OAuth and JWT-based authentication.</p>
-      <sub>HTML · CSS · Three.js · Node.js · MongoDB</sub>
+      <img src="./assets/project-medora.svg" alt="Medora project illustration" width="100%">
+      <h3>✦ Medora</h3>
+      <sub><b>TEAM PROJECT · SYMPTOM ANALYSIS</b></sub>
+      <p>A symptom-analysis web app with a Node.js backend and MongoDB, integrating Gemini and Grok APIs through predefined prompts. Includes Google OAuth and JWT-based authentication.</p>
+      <sub><b>Built with</b> HTML · CSS · Three.js · Node.js · MongoDB</sub>
     </td>
   </tr>
 </table>
 
----
+<p align="center"><img src="./assets/profile-divider.svg" width="100%" alt="Animated gradient divider"></p>
 
-### Tech stack
+<h2 align="center">↗ Explore the portfolio</h2>
+<p align="center">
+  <a href="https://harshitamugdha.github.io/Harshitamugdha/">
+    <img src="./assets/portfolio-preview.gif" alt="Preview of my interactive portfolio website" width="88%">
+  </a>
+</p>
 
-**Frontend**  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark">
-  <img alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=light">
-</picture>
+<p align="center"><a href="https://harshitamugdha.github.io/Harshitamugdha/"><img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-FF6B8A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=21143D" alt="Open portfolio"></a></p>
 
-**Backend, databases & cloud**  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,aws,docker&theme=dark">
-  <img alt="Node.js, Express, MongoDB, PostgreSQL, MySQL, AWS, Docker" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,aws,docker&theme=light">
-</picture>
+<p align="center"><img src="./assets/profile-divider.svg" width="100%" alt="Animated gradient divider"></p>
 
-**Tools & other technologies**  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,cpp,figma&theme=dark">
-  <img alt="Git, GitHub, GitHub Actions, C++, Figma" src="https://skillicons.dev/icons?i=git,github,githubactions,cpp,figma&theme=light">
-</picture>
+<h2 align="center">🧰 Tech stack &amp; tools</h2>
 
----
+<p align="center"><b>Frontend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML CSS JavaScript TypeScript React Next.js Tailwind CSS">
+</p>
 
-### GitHub activity
+<p align="center"><b>Backend · Databases · Cloud</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,aws,docker&theme=dark" alt="Node.js Express MongoDB PostgreSQL MySQL AWS Docker">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=0c0d0b&color=a3a59b&title_color=ecede6&line=b5e853&point=ecede6&area=true&area_color=b5e853&hide_border=false&radius=14&custom_title=Contribution%20activity">
-  <img alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=ffffff&color=57606a&title_color=1f2328&line=4d7c0f&point=1f2328&area=true&area_color=4d7c0f&hide_border=false&radius=14&custom_title=Contribution%20activity" width="100%">
-</picture>
+<p align="center"><b>Developer tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,githubactions,figma,cpp&theme=dark" alt="VS Code Git GitHub GitHub Actions Figma C++">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412C5C?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex">
+  <img src="https://img.shields.io/badge/Claude_Code-CB785C?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitamugdha/Harshitamugdha/output/github-snake-dark.svg">
-  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/Harshitamugdha/Harshitamugdha/output/github-snake.svg" width="100%">
-</picture>
+<p align="center"><img src="./assets/profile-divider.svg" width="100%" alt="Animated gradient divider"></p>
+
+<h2 align="center">📈 GitHub activity</h2>
 
 <p align="center">
-  <sub>Building, learning, and shipping one project at a time.</sub>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=17152D&color=D2CBE8&title_color=F8F5FF&line=4DE2D0&point=FF6B8A&area=true&area_color=A78BFA&hide_border=true&radius=12&custom_title=Contribution%20activity" alt="GitHub contribution activity graph" width="100%">
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitamugdha/Harshitamugdha/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Harshitamugdha/Harshitamugdha/output/github-snake.svg" alt="Contribution graph animation" width="100%">
+  </picture>
+</p>
+
+<p align="center"><img src="./assets/profile-footer.svg" width="100%" alt="Animated colourful footer"></p>
