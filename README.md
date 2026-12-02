@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://harshitamugdha.github.io/Harshitamugdha/">
-    <img src="https://img.shields.io/badge/PORTFOLIO- VISIT-b5e853?style=for-the-badge&labelColor=171a14" alt="Visit portfolio">
+    <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-FF6B8A?style=for-the-badge&labelColor=21143D" alt="Visit portfolio">
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Harshitamugdha&label=PROFILE%20VIEWS&color=b5e853&style=for-the-badge&labelColor=171a14" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=Harshitamugdha&label=PROFILE%20VIEWS&color=A78BFA&style=for-the-badge&labelColor=171a14" alt="Profile views">
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
   </a>
 </p>
 
----
+<p align="center"><img src="./assets/profile-divider.svg" width="100%" alt="Animated gradient divider"></p>
 
 <h2 align="center">✳ Selected work</h2>
 
@@ -59,9 +59,9 @@
   </tr>
 </table>
 
----
+<p align="center"><img src="./assets/profile-divider.svg" width="100%" alt="Animated gradient divider"></p>
 
-<h2 align="center">⌘ Tech stack</h2>
+<h2 align="center">🧰 Tech stack &amp; tools</h2>
 
 <p align="center"><b>Frontend</b></p>
 <p align="center">
@@ -78,17 +78,17 @@
   <img src="https://skillicons.dev/icons?i=vscode,git,github,githubactions,figma,cpp&theme=dark" alt="VS Code Git GitHub GitHub Actions Figma C++">
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/OpenAI_Codex-171a14?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex">
-  <img src="https://img.shields.io/badge/Claude_Code-171a14?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code">
-  <img src="https://img.shields.io/badge/VS_Code-171a14?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="Visual Studio Code">
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412C5C?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex">
+  <img src="https://img.shields.io/badge/Claude_Code-CB785C?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="Visual Studio Code">
 </p>
 
----
+<p align="center"><img src="./assets/profile-divider.svg" width="100%" alt="Animated gradient divider"></p>
 
-<h2 align="center">⌁ GitHub activity</h2>
+<h2 align="center">📈 GitHub activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=0c0d0b&color=a3a59b&title_color=ecede6&line=b5e853&point=ecede6&area=true&area_color=b5e853&hide_border=true&radius=12&custom_title=Contribution%20activity" alt="GitHub contribution activity graph" width="100%">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshitamugdha&bg_color=17152D&color=D2CBE8&title_color=F8F5FF&line=4DE2D0&point=FF6B8A&area=true&area_color=A78BFA&hide_border=true&radius=12&custom_title=Contribution%20activity" alt="GitHub contribution activity graph" width="100%">
 </p>
 
 <p align="center">
@@ -98,6 +98,4 @@
   </picture>
 </p>
 
-<p align="center">
-  <sub>Thanks for stopping by. More things are being built.</sub>
-</p>
+<p align="center"><img src="./assets/profile-footer.svg" width="100%" alt="Animated colourful footer"></p>
