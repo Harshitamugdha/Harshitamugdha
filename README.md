@@ -51,14 +51,27 @@ I build web apps from the interface down: React and Next.js on the front, Node.j
 
 <sub>A recording, so it only plays here. The <a href="https://harshitamugdha.github.io/Harshitamugdha/">live site</a> is interactive: React, GSAP and WebGL.</sub>
 
-## Stack
+## Tech stack &amp; tools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,mysql,aws,docker,githubactions,git,github,vscode,cpp&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,mysql,aws,docker,githubactions,git,github,vscode,cpp&theme=light&perline=10" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, MySQL, AWS, Docker, GitHub Actions, Git, GitHub, VS Code, C++">
-</picture>
+<p align="center"><b>Frontend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML CSS JavaScript TypeScript React Next.js Tailwind CSS">
+</p>
 
-<sub>I also work with AI coding tools daily: Claude Code and OpenAI Codex.</sub>
+<p align="center"><b>Backend · Databases · Cloud</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,aws,docker&theme=dark" alt="Node.js Express MongoDB PostgreSQL MySQL AWS Docker">
+</p>
+
+<p align="center"><b>Developer tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,githubactions,figma,cpp&theme=dark" alt="VS Code Git GitHub GitHub Actions Figma C++">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412C5C?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex">
+  <img src="https://img.shields.io/badge/Claude_Code-CB785C?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+</p>
 
 ## Contributions
 
