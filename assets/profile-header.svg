@@ -1,30 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
-<title id="title">Harshita Mugdha — Full-stack developer</title><desc id="desc">A dark plum banner with animated coral, lavender and aqua gradients, orbiting geometry and developer typography.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Harshita Mugdha - Full-stack developer</title>
+<desc id="desc">Dark plum banner with coral, lavender and aqua orbit lines beside the name Harshita Mugdha and the role full-stack developer.</desc>
+<style>
+ .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 4s ease-in-out infinite; }
+ .p2 { animation-delay: -1.3s; } .p3 { animation-delay: -2.6s; }
+ .orbit { transform-origin: 1000px 150px; animation: drift 40s linear infinite; }
+ @keyframes pulse { 0%, 100% { transform: scale(1); opacity: .55; } 50% { transform: scale(1.7); opacity: 1; } }
+ @keyframes drift { to { transform: rotate(360deg); } }
+ @media (prefers-reduced-motion: reduce) { .pulse, .orbit { animation: none; } }
+</style>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11101F"/><stop offset=".52" stop-color="#25183D"/><stop offset="1" stop-color="#102D38"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11101F"/><stop offset=".55" stop-color="#22173A"/><stop offset="1" stop-color="#102D38"/></linearGradient>
  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF6B8A"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#4DE2D0"/></linearGradient>
- <linearGradient id="name"><stop stop-color="#FFF8FC"/><stop offset=".55" stop-color="#E9DFFF"/><stop offset="1" stop-color="#B8FFF2"/></linearGradient>
- <radialGradient id="aura"><stop stop-color="#A78BFA" stop-opacity=".3"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#D7C9FF" stroke-opacity=".08"/></pattern>
- <clipPath id="clip"><rect width="1200" height="340" rx="22"/></clipPath>
+ <radialGradient id="aura"><stop stop-color="#A78BFA" stop-opacity=".28"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect width="1200" height="300" rx="16"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
- <rect width="1200" height="340" fill="url(#bg)"/><rect width="1200" height="340" fill="url(#grid)"/>
- <ellipse cx="1000" cy="166" rx="260" ry="210" fill="url(#aura)"/>
- <path d="M760 380C835 190 965 54 1240 -30" fill="none" stroke="url(#accent)" stroke-width="54" opacity=".12"/>
- <path d="M760 380C835 190 965 54 1240 -30M810 380C885 205 1010 90 1240 35" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".8"/>
- <g fill="none" stroke="url(#accent)" stroke-width="1.5">
-  <ellipse cx="1000" cy="166" rx="160" ry="78" transform="rotate(-27 1000 166)"/>
-  <ellipse cx="1000" cy="166" rx="190" ry="105" transform="rotate(25 1000 166)" stroke-dasharray="4 10"/>
-  <ellipse cx="1000" cy="166" rx="118" ry="130" transform="rotate(62 1000 166)" opacity=".7"/>
+ <rect width="1200" height="300" fill="url(#bg)"/>
+ <ellipse cx="1000" cy="150" rx="260" ry="200" fill="url(#aura)"/>
+ <path d="M760 340C835 170 965 44 1240 -40" fill="none" stroke="url(#accent)" stroke-width="54" opacity=".1"/>
+ <path d="M760 340C835 170 965 44 1240 -40M810 340C885 185 1010 80 1240 25" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".75"/>
+ <g class="orbit" fill="none" stroke="url(#accent)" stroke-width="1.5">
+  <ellipse cx="1000" cy="150" rx="160" ry="78" transform="rotate(-27 1000 150)"/>
+  <ellipse cx="1000" cy="150" rx="190" ry="105" transform="rotate(25 1000 150)" stroke-dasharray="4 10"/>
+  <ellipse cx="1000" cy="150" rx="118" ry="130" transform="rotate(62 1000 150)" opacity=".7"/>
  </g>
- <circle cx="872" cy="104" r="5" fill="#FF6B8A"><animate attributeName="r" values="4;8;4" dur="3.2s" repeatCount="indefinite"/></circle>
- <circle cx="1130" cy="185" r="5" fill="#4DE2D0"><animate attributeName="r" values="5;9;5" dur="4s" repeatCount="indefinite"/></circle>
- <circle cx="1000" cy="42" r="4" fill="#A78BFA"><animate attributeName="opacity" values=".25;1;.25" dur="2.7s" repeatCount="indefinite"/></circle>
- <path d="M74 72H132" stroke="#4DE2D0" stroke-width="4" stroke-linecap="round"/>
- <text x="74" y="157" fill="url(#name)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="750" letter-spacing="-2">HARSHITA MUGDHA</text>
- <text x="78" y="202" fill="#FF91A8" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">FULL-STACK DEVELOPER</text>
- <text x="78" y="247" fill="#D8D0E9" font-family="Inter,Arial,sans-serif" font-size="17">Building thoughtful interfaces, reliable backends &amp; useful products.</text>
- <text x="78" y="300" fill="#B9B0D0" font-family="ui-monospace,Consolas,monospace" font-size="12">const mindset = ["curious", "build", "iterate", "ship"];</text>
- <text x="1125" y="304" text-anchor="end" fill="#4DE2D0" font-family="ui-monospace,Consolas,monospace" font-size="12" letter-spacing="2">DESIGN / BUILD / SHIP</text>
-</g></svg>
+ <circle class="pulse" cx="872" cy="92" r="5" fill="#FF6B8A"/>
+ <circle class="pulse p2" cx="1130" cy="170" r="5" fill="#4DE2D0"/>
+ <circle class="pulse p3" cx="1000" cy="30" r="4" fill="#A78BFA"/>
+ <text x="76" y="140" fill="#F8F5FF" font-family="Segoe UI,-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5">Harshita Mugdha</text>
+ <text x="78" y="186" fill="#FF91A8" font-family="Segoe UI,-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif" font-size="22" font-weight="600">Full-stack developer</text>
+ <text x="78" y="226" fill="#D2CBE8" font-family="Segoe UI,-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif" font-size="18">Interfaces, APIs, databases and deployment, built end to end.</text>
+</g>
+</svg>
